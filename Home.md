@@ -14,5 +14,9 @@ The Hardware component of the **&#181;Peppy** has the following features:
     * Infrared Remote Control
     * Web Browser running on any computer/mobile device in a local network
 
+<p align="center">
+[[https://github.com/project-owner/microPeppy.doc/blob/master/mp.jpg|alt=mp]]
+</p>
+
 [<<Previous](https://github.com/project-owner/PeppyPlayers.doc/wiki/Home) | [Next>>]()
 
