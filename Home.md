@@ -1,4 +1,3 @@
-### Introduction
 **&#181;Peppy** is the second model of the [Peppy Players](https://github.com/project-owner/PeppyPlayers.doc/wiki/Home).
 
 <p align="center">
