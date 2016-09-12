@@ -1,6 +1,5 @@
 # Contents
-* [Home](https://github.com/project-owner/Peppy.doc/wiki/Home)
-    * [Introduction](https://github.com/project-owner/microPeppy.doc/wiki/Home#introduction)
+* [Home](https://github.com/project-owner/microPeppy.doc/wiki/Home)
 * [Hardware](https://github.com/project-owner/Peppy.doc/wiki/Hardware)
     * [Raspberry Pi 2](https://github.com/project-owner/Peppy.doc/wiki/Raspberry Pi 2)
     * [Amplifier](https://github.com/project-owner/Peppy.doc/wiki/Amplifier)
