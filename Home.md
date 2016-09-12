@@ -1,4 +1,4 @@
-**&#181;Peppy** is the second model of the [Peppy Players](https://github.com/project-owner/PeppyPlayers.doc/wiki/Home).
+**&#181;Peppy** is the portable model of the [Peppy Players](https://github.com/project-owner/PeppyPlayers.doc/wiki/Home).
 
 <p align="center">
 [[https://github.com/project-owner/microPeppy.doc/blob/master/micro-peppy.png|alt=micro-peppy]]
