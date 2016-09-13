@@ -17,4 +17,4 @@ The Hardware component of the **&#181;Peppy** has the following features:
 [[https://github.com/project-owner/microPeppy.doc/blob/master/mp.jpg|alt=mp]]
 </p>
 
-[<<Previous](https://github.com/project-owner/microPeppy.doc/wiki/Home) | [Next>>](https://github.com/project-owner/microPeppy.doc/wiki/Hardware)
+[<<Previous](https://github.com/project-owner/PeppyPlayers.doc/wiki) | [Next>>](https://github.com/project-owner/microPeppy.doc/wiki/Hardware)
