@@ -1,1 +1,3 @@
-Zero
+Raspberry Pi Zero is the cheapest Raspberry Pi model. It costs just $5. But it has enough power for audio playback. It has only mini-USB connectors on-board and doesn't have network connector. In order to connect to this module over network you will need either USB WiFi dongle connected through mini-USB adapter or USB-Ethernet adapter. There is also another way to install all required software on Pi Zero. If you have spare Raspberry Pi 2 or 3 board you can install and configure everything on that board and then just remove Micro SD flash card and install it on Pi Zero. As I had spare Raspberry Pi 2 board I followed this way.
+
+Raspberry Pi Zero comes without GPIO connector installed on it. I think the easiest way to connect DAC to Pi Zero is to solder 40-pin connector to the board. This way you will get reliable connection/contact and you don't have to figure out yourself which pins should be connected to the DAC and which not.
