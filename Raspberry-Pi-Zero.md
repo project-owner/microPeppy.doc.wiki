@@ -11,3 +11,5 @@ Raspberry Pi Zero comes without GPIO connector installed on it. The easiest way 
 </p>
 
 8 GB Micro SD card was used for OS and applications. The procedure of preparing the card is the same as for Peppy Player.
+
+[<<Previous](https://github.com/project-owner/microPeppy.doc/wiki/Hardware) | [Next>>](https://github.com/project-owner/microPeppy.doc/wiki/Pimoroni pHAT DAC)
