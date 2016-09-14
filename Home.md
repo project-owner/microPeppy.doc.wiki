@@ -1,4 +1,4 @@
-**&#181;Peppy** is the portable model of the [Peppy Player](https://github.com/project-owner/PeppyPlayers.doc/wiki/Home).
+**&#181;Peppy** is the portable model of the [Peppy Player](https://github.com/project-owner/PeppyPlayers.doc/wiki/Home). It can be powered by battery and it can connect to the network using USB WiFi dongle.
 
 <p align="center">
 [[https://github.com/project-owner/microPeppy.doc/blob/master/micro-peppy.png|alt=micro-peppy]]
