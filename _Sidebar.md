@@ -3,7 +3,7 @@
 * [Hardware](https://github.com/project-owner/microPeppy.doc/wiki/Hardware)
     * [Raspberry Pi Zero](https://github.com/project-owner/microPeppy.doc/wiki/Raspberry Pi Zero)
     * [Pimoroni DAC](https://github.com/project-owner/microPeppy.doc/wiki/Pimoroni pHAT DAC)
-    * [DROK 3W Amplifier](https://github.com/project-owner/Peppy.doc/wiki/DROK 3W Amplifier)
+    * [DROK 3W Amplifier](https://github.com/project-owner/microPeppy.doc/wiki/DROK 3W Amplifier)
     * [Power Module](https://github.com/project-owner/microPeppy.doc/wiki/MORNSUN Isolated Power Module)
     * [PiTFT Display](https://github.com/project-owner/microPeppy.doc/wiki/PiTFT Display)
     * [DROK Speakers](https://github.com/project-owner/microPeppy.doc/wiki/DROK Speakers)
