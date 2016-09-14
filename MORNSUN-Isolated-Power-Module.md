@@ -1,1 +1,1 @@
-power
+[Mornsun B0505S chip](http://www.mornsun-power.com/uploads/pdf/B_S(D)-W2.pdf) provides isolated +5V voltage regulator. It helps to kill the noise over Raspberry power line.
