@@ -4,7 +4,7 @@
 [[https://github.com/project-owner/microPeppy.doc/blob/master/images/hardware/amp.jpg|alt=amp]]
 </p>
 
-Input signal connector of the amplifier was glued by super glue to the small PCB which in turn was mounted on top of the DAC:
+Unfortunately the model which I got didn't have any mounting holes. Therefore the input signal connector of the amplifier was glued by super glue to the small PCB which in turn was mounted on top of the DAC:
 
 <p align="center">
 [[https://github.com/project-owner/microPeppy.doc/blob/master/images/hardware/amp-conn.jpg|alt=amp-conn]]
