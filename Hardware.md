@@ -22,4 +22,8 @@ The following image shows all hardware ingredients which were used for **µPeppy
 
 The same [Mechanical](https://github.com/project-owner/Peppy.doc/wiki/Hardware#mechanical-tools) and [Electrical](https://github.com/project-owner/Peppy.doc/wiki/Hardware#electrical-tools) tools were used for making **µPeppy** hardware as for making **Peppy** hardware.
 
+<p align="center">
+[[https://github.com/project-owner/microPeppy.doc/blob/master/images/hardware/h.jpg|alt=h]]
+</p>
+
 [<<Previous](https://github.com/project-owner/microPeppy.doc/wiki/Home) | [Next>>](https://github.com/project-owner/microPeppy.doc/wiki/Raspberry Pi Zero)
