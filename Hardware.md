@@ -16,9 +16,9 @@ The following image shows all hardware ingredients which were used for **µPeppy
 
 6. [**DROK Speakers**](https://github.com/project-owner/microPeppy.doc/wiki/DROK Speakers). These speakers are 4 Ohm full-range 5W. The diagonal size is 2 inches.
 
-7. [**Infrared Sensor**](https://github.com/project-owner/microPeppy.doc/wiki/Infrared Sensor). This sensor connected to Raspberry Pi Zero allows to control player using any remote control which you have in your disposal. As power pin of this sensor should be connected to +5V it's recommended to connect in series 1kOhm resistor with output pin of the sensor which goes to GPIO (3.3V). The 1kOhm resistor is shown in the image next to the sensor.
+7. [**Infrared Sensor**](https://github.com/project-owner/Peppy.doc/wiki/Infrared%20Sensor). This sensor connected to Raspberry Pi Zero allows to control player using any remote control which you have in your disposal. The steps required to connect infrared sensor to **µPeppy** are the same as the steps to connect it to **Peppy** player.
 
-8. [**Speaker Grille**](https://github.com/project-owner/microPeppy.doc/wiki/Speaker Grille). These grilles protect speakers from the damage and provide finished look and feel to the back side of the player.
+8. [**Speaker Grille**](http://www.ebay.com/itm/321802403284). These grilles protect speakers from the damage and provide finished look and feel to the back side of the player.
 
 The same [Mechanical](https://github.com/project-owner/Peppy.doc/wiki/Hardware#mechanical-tools) and [Electrical](https://github.com/project-owner/Peppy.doc/wiki/Hardware#electrical-tools) tools were used for making **µPeppy** hardware as for making **Peppy** hardware.
 
