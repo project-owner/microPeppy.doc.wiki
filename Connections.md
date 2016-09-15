@@ -38,4 +38,4 @@ The last variant is the mixture of the portable power from battery and wired Eth
 [[https://github.com/project-owner/microPeppy.doc/blob/master/images/hardware/conn4.jpg|alt=conn4]]
 </p>
 
-[<<Previous](https://github.com/project-owner/microPeppy.doc/wiki/Speaker Grille) | [Next>>](https://github.com/project-owner/microPeppy.doc/wiki/Software)
+[<<Previous](https://github.com/project-owner/microPeppy.doc/wiki/DROK Speakers) | [Next>>](https://github.com/project-owner/microPeppy.doc/wiki/Software)
