@@ -8,7 +8,6 @@
     * [PiTFT Display](https://github.com/project-owner/microPeppy.doc/wiki/PiTFT Display)
     * [DROK Speakers](https://github.com/project-owner/microPeppy.doc/wiki/DROK Speakers)
     * [Infrared Sensor](https://github.com/project-owner/microPeppy.doc/wiki/Infrared Sensor)
-    * [Speaker Grille](https://github.com/project-owner/microPeppy.doc/wiki/Speaker Grille)
     * [Connections](https://github.com/project-owner/microPeppy.doc/wiki/Connections)
 * [Software](https://github.com/project-owner/microPeppy.doc/wiki/Software)
 * [Woodware](https://github.com/project-owner/microPeppy.doc/wiki/Woodware)
