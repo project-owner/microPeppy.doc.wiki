@@ -12,3 +12,4 @@
 [[https://github.com/project-owner/microPeppy.doc/blob/master/images/hardware/ps.png|alt=ps]]
 </p>
 
+[<<Previous](https://github.com/project-owner/microPeppy.doc/wiki/DROK 3W Amplifier) | [Next>>](https://github.com/project-owner/microPeppy.doc/wiki/PiTFT Display)
