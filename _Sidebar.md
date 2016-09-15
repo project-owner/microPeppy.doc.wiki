@@ -1,5 +1,6 @@
 # Contents
-* [Home](https://github.com/project-owner/microPeppy.doc/wiki/Home)
+* [Peppy Players](https://github.com/project-owner/PeppyPlayers.doc/wiki/Home)
+* [µPeppy Home](https://github.com/project-owner/microPeppy.doc/wiki/Home)
 * [Hardware](https://github.com/project-owner/microPeppy.doc/wiki/Hardware)
     * [Raspberry Pi Zero](https://github.com/project-owner/microPeppy.doc/wiki/Raspberry Pi Zero)
     * [Pimoroni DAC](https://github.com/project-owner/microPeppy.doc/wiki/Pimoroni pHAT DAC)
