@@ -8,6 +8,7 @@
     * [Power Module](https://github.com/project-owner/microPeppy.doc/wiki/MORNSUN Isolated Power Module)
     * [PiTFT Display](https://github.com/project-owner/microPeppy.doc/wiki/PiTFT Display)
     * [DROK Speakers](https://github.com/project-owner/microPeppy.doc/wiki/DROK Speakers)
+    * [Assembling](https://github.com/project-owner/microPeppy.doc/wiki/Assembling)
     * [Connections](https://github.com/project-owner/microPeppy.doc/wiki/Connections)
 * [Software](https://github.com/project-owner/microPeppy.doc/wiki/Software)
 * [Woodware](https://github.com/project-owner/microPeppy.doc/wiki/Woodware)
