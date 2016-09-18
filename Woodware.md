@@ -20,7 +20,7 @@ Initial rough cut to make pieces smaller for easier handling.
 [[https://github.com/project-owner/microPeppy.doc/blob/master/images/woodware/sanding.jpg|alt=sanding]]
 </p>
 
-[Gluing](https://github.com/project-owner/Peppy.doc/wiki/Gluing) pieces together. Additional sanding should be applied afterwards to remove glue spills and adjust inner surfaces to the correct dimensions.
+[Gluing](https://github.com/project-owner/Peppy.doc/wiki/Gluing) pieces together. Additional sanding should be applied afterwards to remove glue marks and adjust inner surfaces to the correct dimensions.
 
 <p align="center">
 [[https://github.com/project-owner/microPeppy.doc/blob/master/images/woodware/glue.jpg|alt=glue]]
