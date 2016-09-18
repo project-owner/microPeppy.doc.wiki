@@ -49,3 +49,5 @@ The final step - [applying shellac](https://github.com/project-owner/Peppy.doc/w
 <p align="center">
 [[https://github.com/project-owner/microPeppy.doc/blob/master/images/woodware/finish.jpg|alt=finish]]
 </p>
+
+[<<Previous](https://github.com/project-owner/microPeppy.doc/wiki/Software)
