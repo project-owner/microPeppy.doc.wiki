@@ -1,6 +1,6 @@
 The procedure of making the wooden case for **µPeppy** is the same as for [**Peppy**](https://github.com/project-owner/Peppy.doc/wiki/Woodware) player. The difference is in the wood type used for making **µPeppy**. [African Sapele](https://en.wikipedia.org/wiki/Sapele) which is the kind of mahogany was used for **µPeppy**. Also slightly different design was in use for **µPeppy's** wooden case. The thickness of Sapele boards which I had was 1/2". It's more difficult to saw hardwood boards of such thickness on scroll saw.
 
-Several pictures showing the process of making the wooden case for **µPeppy** are shown below.
+Here are several pictures showing the process of making the wooden case for **µPeppy** player.
 
 Initial rough cut to make pieces smaller for easier handling.
 
