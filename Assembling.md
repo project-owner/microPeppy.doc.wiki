@@ -1,5 +1,3 @@
-The procedure of making a wooden case for **µPeppy** is the same as for [**Peppy**](https://github.com/project-owner/Peppy.doc/wiki/Woodware). The difference is in the wood type used for making **µPeppy**. Sapele wood which is the kind of mahogany was used for **µPeppy**. Also slightly different design was in use for **µPeppy's** wooden case. Several pictures showing the process of making wooden case for **µPeppy** are shown below.
-
 Installing screws for mounting [Hardware](https://github.com/project-owner/microPeppy.doc/wiki/Hardware).
 
 <p align="center">
