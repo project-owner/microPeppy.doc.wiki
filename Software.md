@@ -4,7 +4,7 @@ The Raspbian OS image used for **µPeppy** is Adafruit specific image which has 
 
 Pimoroni DAC driver is the same as HiFiBerry DAC+ driver. The details of installation and configuration of that driver can be found on [Pimoroni's web site](http://learn.pimoroni.com/tutorial/phat/raspberry-pi-phat-dac-install).
 
-The following changes should be made in the configuration file (config.txt) after installing [Peppy software](https://github.com/project-owner/Peppy.doc/wiki/Peppy).
+As **µPeppy** has different screen resolution and doesn't use Rotary Encoders the following changes should be made in the configuration file (config.txt) after installing [Peppy software](https://github.com/project-owner/Peppy.doc/wiki/Peppy).
 
 ```
 width = 320
@@ -12,3 +12,5 @@ height = 240
 use.rotary.encoders = False
 ```
 If you are planning to use wireless connection through USB WiFi dongle then additional configuration settings should be done. The details of those changes could be found in the Internet, for example [here](http://raspberrypi.stackexchange.com/questions/37920/how-do-i-set-up-networking-wifi-static-ip).
+
+[<<Previous](https://github.com/project-owner/microPeppy.doc/wiki/Connections) | [Next>>](https://github.com/project-owner/microPeppy.doc/wiki/Woodware)
