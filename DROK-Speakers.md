@@ -6,4 +6,4 @@ The speaker grille which was used for the project has almost the same size as sp
 [[https://github.com/project-owner/microPeppy.doc/blob/master/images/hardware/speaker-cut.jpg|alt=speaker-cut]]
 </p>
 
-[<<Previous](https://github.com/project-owner/microPeppy.doc/wiki/PiTFT Display) | [Next>>](https://github.com/project-owner/microPeppy.doc/wiki/Connections)
+[<<Previous](https://github.com/project-owner/microPeppy.doc/wiki/PiTFT Display) | [Next>>](https://github.com/project-owner/microPeppy.doc/wiki/Assembling)
