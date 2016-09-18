@@ -12,3 +12,7 @@
     * [Connections](https://github.com/project-owner/microPeppy.doc/wiki/Connections)
 * [Software](https://github.com/project-owner/microPeppy.doc/wiki/Software)
 * [Woodware](https://github.com/project-owner/microPeppy.doc/wiki/Woodware)
+    * [Sawing](https://github.com/project-owner/microPeppy.doc/wiki/Woodware#sawing)
+    * [Sanding](https://github.com/project-owner/microPeppy.doc/wiki/Woodware#sanding)
+    * [Gluing](https://github.com/project-owner/microPeppy.doc/wiki/Woodware#gluing)
+    * [Finishing](https://github.com/project-owner/microPeppy.doc/wiki/Woodware#finishing)
