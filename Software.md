@@ -11,6 +11,6 @@ width = 320
 height = 240
 use.rotary.encoders = False
 ```
-If you are planning to use wireless connection through USB WiFi dongle then additional configuration settings should be done. The details of those changes could be found in the Internet, for example [here](http://raspberrypi.stackexchange.com/questions/37920/how-do-i-set-up-networking-wifi-static-ip).
+If you are planning to use wireless [connection](https://github.com/project-owner/microPeppy.doc/wiki/Connections) through USB WiFi dongle then additional configuration settings should be done. The details of those changes could be found in the Internet, for example [here](http://raspberrypi.stackexchange.com/questions/37920/how-do-i-set-up-networking-wifi-static-ip).
 
 [<<Previous](https://github.com/project-owner/microPeppy.doc/wiki/Connections) | [Next>>](https://github.com/project-owner/microPeppy.doc/wiki/Woodware)
