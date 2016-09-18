@@ -38,7 +38,7 @@ Mounting back Speaker Grilles.
 [[https://github.com/project-owner/microPeppy.doc/blob/master/images/hardware/a-7.jpg|alt=a-7]]
 </p>
 
-Attaching Front Panel made of black opaque acrylic glass.
+Attaching Front Panel made of black opaque acrylic glass with round transparent insertion for IR Remote.
 
 <p align="center">
 [[https://github.com/project-owner/microPeppy.doc/blob/master/images/hardware/a-8.jpg|alt=a-8]]
