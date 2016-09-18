@@ -32,7 +32,7 @@ Initial rough cut to make pieces smaller for easier handling.
 [[https://github.com/project-owner/microPeppy.doc/blob/master/images/woodware/glue.jpg|alt=glue]]
 </p>
 
-Attached by scotch the paper marked for drilling ventilation holes.
+Attaching by scotch the paper marked for drilling ventilation holes.
 
 <p align="center">
 [[https://github.com/project-owner/microPeppy.doc/blob/master/images/woodware/drill.jpg|alt=drill]]
