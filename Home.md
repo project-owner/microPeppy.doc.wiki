@@ -11,7 +11,7 @@ The Hardware component of the **&#181;Peppy** has the following features:
 * **&#181;Peppy** doesn't use Rotary Encoders.
 * There are two main methods to control **&#181;Peppy** functionality:
     * Infrared Remote Control
-    * Web Browser running on any computer/mobile device in a local network
+    * Web Browser running on any computer/mobile device connected to your local network
 
 <p align="center">
 [[https://github.com/project-owner/microPeppy.doc/blob/master/mp.jpg|alt=mp]]
