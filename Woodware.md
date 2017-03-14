@@ -2,8 +2,7 @@ The procedure of making the wooden case for **µPeppy** is the same as for [**Pe
 
 Here are several pictures showing the process of making the wooden case for **µPeppy** player.
 
-###Sawing###
-
+### Sawing
 Initial rough cut to make pieces smaller for easier handling.
 
 <p align="center">
@@ -16,16 +15,14 @@ Initial rough cut to make pieces smaller for easier handling.
 [[https://github.com/project-owner/microPeppy.doc/blob/master/images/woodware/saw.jpg|alt=saw]]
 </p>
 
-###Sanding###
-
+### Sanding
 [Sanding](https://github.com/project-owner/Peppy.doc/wiki/Sanding) on the marble block using 120 and 320 grit sanding paper.
 
 <p align="center">
 [[https://github.com/project-owner/microPeppy.doc/blob/master/images/woodware/sanding.jpg|alt=sanding]]
 </p>
 
-###Gluing###
-
+### Gluing
 [Gluing](https://github.com/project-owner/Peppy.doc/wiki/Gluing) pieces together. Additional sanding should be applied afterwards to remove glue marks and adjust inner surfaces to the correct dimensions.
 
 <p align="center">
@@ -44,8 +41,7 @@ Attaching by scotch the paper marked for drilling ventilation holes.
 [[https://github.com/project-owner/microPeppy.doc/blob/master/images/woodware/trial.jpg|alt=trial]]
 </p>
 
-###Finishing###
-
+### Finishing
 [Applying linseed oil](https://github.com/project-owner/Peppy.doc/wiki/Finishing).
 
 <p align="center">
