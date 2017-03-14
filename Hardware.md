@@ -10,7 +10,7 @@ The following image shows all hardware ingredients which were used for **µPeppy
 
 3. [**DROK 3W Amplifier**](https://github.com/project-owner/microPeppy.doc/wiki/DROK-3W-Amplifier). This module receives line signal from DAC and outputs amplified signal to the speakers.
 
-4. [**MORNSUN Isolated Power Module**](https://github.com/project-owner/microPeppy.doc/wiki/MORNSUN Isolated Power Module). This chip provides stable 5V voltage from the noisy +5V taken from GPIO. Three chips were connected in parallel to get 3 W power as one chip provides only 1 W power. The outputs are connected together through diodes shown in the image next to the chips.
+4. [**MORNSUN Isolated Power Module**](https://github.com/project-owner/microPeppy.doc/wiki/MORNSUN-Isolated-Power-Module). This chip provides stable 5V voltage from the noisy +5V taken from GPIO. Three chips were connected in parallel to get 3 W power as one chip provides only 1 W power. The outputs are connected together through diodes shown in the image next to the chips.
 
 5. [**PiTFT Display**](https://github.com/project-owner/microPeppy.doc/wiki/PiTFT-Display). This LCD screen has size 2.2" and resolution 320x240 pixels.
 
