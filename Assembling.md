@@ -56,4 +56,4 @@ Done!
 [[https://github.com/project-owner/microPeppy.doc/blob/master/images/hardware/a-10.jpg|alt=a-10]]
 </p>
 
-[<<Previous](https://github.com/project-owner/microPeppy.doc/wiki/PiTFT Display) | [Next>>](https://github.com/project-owner/microPeppy.doc/wiki/Connections)
+[<<Previous](https://github.com/project-owner/microPeppy.doc/wiki/PiTFT-Display) | [Next>>](https://github.com/project-owner/microPeppy.doc/wiki/Connections)
