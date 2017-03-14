@@ -23,4 +23,4 @@ The chip's efficiency is about 80%. It doesn't need heat sink for normal usage w
 [[https://github.com/project-owner/microPeppy.doc/blob/master/images/hardware/psm.jpg|alt=psm]]
 </p>
 
-[<<Previous](https://github.com/project-owner/microPeppy.doc/wiki/DROK 3W Amplifier) | [Next>>](https://github.com/project-owner/microPeppy.doc/wiki/PiTFT Display)
+[<<Previous](https://github.com/project-owner/microPeppy.doc/wiki/DROK-3W-Amplifier) | [Next>>](https://github.com/project-owner/microPeppy.doc/wiki/PiTFT-Display)
