@@ -20,4 +20,4 @@ This display comes together with 40-pin GPIO connector. Instead of that connecto
 [[https://github.com/project-owner/microPeppy.doc/blob/master/images/hardware/tft-conn.jpg|alt=tft-conn]]
 </p>
 
-[<<Previous](https://github.com/project-owner/microPeppy.doc/wiki/MORNSUN Isolated Power Module) | [Next>>](https://github.com/project-owner/microPeppy.doc/wiki/DROK Speakers)
+[<<Previous](https://github.com/project-owner/microPeppy.doc/wiki/MORNSUN-Isolated-Power-Module) | [Next>>](https://github.com/project-owner/microPeppy.doc/wiki/DROK-Speakers)
