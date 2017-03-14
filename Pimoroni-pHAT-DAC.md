@@ -14,4 +14,4 @@ Connection to the DAC can be done either using 3.5mm connector or by soldering w
 [[https://github.com/project-owner/microPeppy.doc/blob/master/images/hardware/dac-conn.jpg|alt=dac-conn]]
 </p>
 
-[<<Previous](https://github.com/project-owner/microPeppy.doc/wiki/Raspberry Pi Zero) | [Next>>](https://github.com/project-owner/microPeppy.doc/wiki/DROK 3W Amplifier)
+[<<Previous](https://github.com/project-owner/microPeppy.doc/wiki/Raspberry-Pi-Zero) | [Next>>](https://github.com/project-owner/microPeppy.doc/wiki/DROK-3W-Amplifier)
