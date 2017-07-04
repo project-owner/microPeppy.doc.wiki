@@ -6,7 +6,7 @@ The hardware components used for the original version of **µPeppy** can be foun
 [[https://github.com/project-owner/microPeppy.doc/blob/master/images/hardware/change.jpg|alt=Change]]
 </p>
 
-After this replacement now the hardware looks like this:
+The wires which go to the Infrared Sensor and to the display were wired directly to the GPIO connector on the **MiniAmp** board. Be aware that this is violation of the board warranty. Do it at your own risk. Finally after all these changes the hardware looks like this:
 
 <p align="center">
 [[https://github.com/project-owner/microPeppy.doc/blob/master/images/hardware/change-1.jpg|alt=Change-1]]
