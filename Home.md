@@ -6,7 +6,7 @@
 
 The Hardware component of the **&#181;Peppy** has the following features:
 * It is based on the single-board computer Raspberry Pi Zero.
-* High quality audio achieved by using external Digital-to-Analog Converter (DAC) and Amplifier with isolated power supply.
+* High quality audio achieved by using HiFiBerry MiniAmp amplifier.
 * The screen resolution of **&#181;Peppy** is 320x240 pixels. The LCD used for **&#181;Peppy** doesn't have touchscreen.
 * **&#181;Peppy** doesn't use Rotary Encoders.
 * There are two main methods to control **&#181;Peppy** functionality:
