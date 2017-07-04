@@ -1,5 +1,5 @@
 <p align="center">
-[[https://github.com/project-owner/microPeppy.doc/blob/master/images/hardware/miniamp.jpg|alt=miniamp]]
+[[https://github.com/project-owner/microPeppy.doc/blob/master/images/hardware/miniamp-1.jpg|alt=miniamp]]
 </p>
 
 [**HiFiBerry MiniAmp**](https://www.hifiberry.com/shop/boards/miniamp) is the integrated amplifier for Raspberry Pi Zero. It provides 3W output and can be directly connected to the Pi's GPIO connector. It takes power from that connector as well. The board should be configured as hifiberry-dac.
