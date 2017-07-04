@@ -6,6 +6,12 @@ The hardware components used for the original version of **µPeppy** can be foun
 [[https://github.com/project-owner/microPeppy.doc/blob/master/images/hardware/change.jpg|alt=Change]]
 </p>
 
+After this replacement now the hardware looks like this:
+
+<p align="center">
+[[https://github.com/project-owner/microPeppy.doc/blob/master/images/hardware/change-1.jpg|alt=Change-1]]
+</p>
+
 ## Initial Hardware Version
 
 The following image shows all hardware ingredients which were originally used for **µPeppy**. You can use another appropriate components but this wiki will describe installation and configuration of the particular hardware components shown below.
