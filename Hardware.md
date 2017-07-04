@@ -1,4 +1,14 @@
-The following image shows all hardware ingredients which were used for **µPeppy**. You can use another appropriate components but this wiki will describe installation and configuration of the particular hardware components shown below.
+## Updated Hardware Version
+
+The hardware components used for the original version of **µPeppy** can be found below in the section **Initial Hardware Version**. The player was created using discrete components for DAC and Amplifier. Some time after this implementation HiFiBerry released new version of their amplifier for Raspberry Pi Zero model. It's called **MiniAmp** and it consists of DAC and Amplifier on the same board. That's why it eliminates the need in multiple discrete components originally used in **µPeppy** Hardware. So **MiniAmp** replaced separate DAC, Amplifier and Voltage Regulator in a new version of the **µPeppy** Hardware:
+
+<p align="center">
+[[https://github.com/project-owner/microPeppy.doc/blob/master/images/hardware/change.jpg|alt=Change]]
+</p>
+
+## Initial Hardware Version
+
+The following image shows all hardware ingredients which were originally used for **µPeppy**. You can use another appropriate components but this wiki will describe installation and configuration of the particular hardware components shown below.
 
 <p align="center">
 [[https://github.com/project-owner/microPeppy.doc/blob/master/images/hardware/hardware.jpg|alt=Hardware]]
