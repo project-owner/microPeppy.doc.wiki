@@ -17,7 +17,7 @@ Mounting [Rubber Feet](http://www.ebay.com/itm/350817218725)
 Installing [Hardware](https://github.com/project-owner/microPeppy.doc/wiki/Hardware).
 
 <p align="center">
-[[https://github.com/project-owner/microPeppy.doc/blob/master/images/hardware/a-4.jpg|alt=a-4]]
+[[https://github.com/project-owner/microPeppy.doc/blob/master/images/hardware/a-11.jpg|alt=a-11]]
 </p>
 
 Installing [Speakers](https://github.com/project-owner/microPeppy.doc/wiki/DROK%20Speakers).
